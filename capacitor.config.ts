@@ -4,9 +4,10 @@ const config: CapacitorConfig = {
   appId: 'com.eadchat.app',
   appName: 'EADchat',
   webDir: 'dist',
-  server: {
-    androidScheme: 'https'
-  }
+  plugins: {
+    CapacitorHttp: { enabled: true }
+  },
+  server: { androidScheme: 'https' }
 };
 
 export default config;
